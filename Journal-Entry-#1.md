@@ -14,9 +14,12 @@
 * Downloaded and installed docker
   * sudo apt update
   * sudo apt install docker.io
-* Create Image.
+* Create docker Image.
   * git clone the course repository to get the docker file.
   * sudo docker build ./ (Use this command in the directory with the dockerfile).
+* Create container.
+  * docker create --name sean_container_test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9
+  * I dont really know what the 80:80 is. Only have an idea that its a docker port, but I googled and it told me to do 80:80. 
 
 ## Conclusion
 Ready to start the course and learned the basics of docker.
