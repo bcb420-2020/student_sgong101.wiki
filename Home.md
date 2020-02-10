@@ -7,4 +7,4 @@
 * [Journal Entry #1: Initial Setup](https://github.com/bcb420-2020/student_sgong101/wiki/Journal-Entry-%231)
 
 ## Assignments
-* [A1](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_sgong101/blob/master/BCB420_A1.nb.html)
+* [A1 HTML](https://bcb420-2020.github.io/student_sgong101/BCB420_A1.nb.html)
